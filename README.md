@@ -48,6 +48,10 @@ with torch.no_grad():
 
 ---
 
+## Generating StyleBench-like data
+
+Follow the [data generation guide](generation/README_DATAGEN.md) for IP-Adapter, InstantID and InfiniteYou. Set up the selected upstream project first and place the corresponding generation code in its directory.
+
 ## Training
 
 Install the additional dependencies:
