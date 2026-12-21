@@ -356,13 +356,14 @@ def train(model, dataset_root, epochs=5, batch_size=48, lr=1e-4):
         print(f"[Epoch {epoch+1}/{epochs}] Loss = {avg_loss:.4f}")
 
         # Save a checkpoint
+        checkpoint_path = f"ckpt/checkpoint_clip_epoch{epoch+1}.pt"
         torch.save(
             {
                 "angular_head": angular_head.state_dict(),
                 "model": model.state_dict(),
             },
-            f"ckpt/checkpoint_clip_epoch{epoch+1}.pt"
+            checkpoint_path
         )
-        wandb.save(f"checkpoint_clip_epoch{epoch+1}.pt")
+        wandb.save(checkpoint_path)
 
 train(model, dataset_root="styleid-s/", epochs=5, batch_size=56, lr=1e-4)
