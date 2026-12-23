@@ -45,7 +45,7 @@ class StyleIDS_Dataset(Dataset):
             # Case 1: p3 (no style subfolders)
             # --------------------------------------------------
             if method == "p3":
-                img_paths = glob.glob(os.path.join(method_path, "*.png"))
+                img_paths = sorted(glob.glob(os.path.join(method_path, "*.png")))
 
                 for p in img_paths:
                     filename = os.path.basename(p)
@@ -69,7 +69,7 @@ class StyleIDS_Dataset(Dataset):
                     if not os.path.isdir(cat_path):
                         continue
 
-                    img_paths = glob.glob(os.path.join(cat_path, "*.png"))
+                    img_paths = sorted(glob.glob(os.path.join(cat_path, "*.png")))
 
                     for p in img_paths:
                         filename = os.path.basename(p)
