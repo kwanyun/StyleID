@@ -20,6 +20,7 @@ It can be used for **identity similarity measurement, retrieval, evaluation, and
 ```bash
 pip install torch transformers==4.52.0 pillow
 ```
+To use the [sample image](data/ex.png), start Python in the repository root. If you run the example elsewhere, set `img_path` to the absolute path of your image.
 
 ```python
 import torch
