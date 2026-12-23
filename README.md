@@ -108,8 +108,9 @@ If you find this work useful, please cite the paper:
 @article{yun2026styleid,
   title={StyleID: A Perception-Aware Dataset and Metric for Stylization-Agnostic Facial Identity Recognition},
   author={Yun, Kwan and Lee, Changmin and Jeong, Ayeong and Kim, Youngseo and Lee, Seungmi and Noh, Junyong},
-  journal={arXiv preprint arXiv:2604.21689},
-  year={2026}
+  journal={ACM Transactions on Graphics},
+  year={2026},
+  doi={10.1145/3811360}
 }
 ```
 
